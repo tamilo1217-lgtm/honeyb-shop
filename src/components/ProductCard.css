@@ -1,0 +1,148 @@
+.card {
+  background: var(--white);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(212, 160, 23, 0.15);
+  box-shadow: var(--shadow);
+  transition: transform 0.22s, box-shadow 0.22s;
+  animation: fadeUp 0.35s ease both;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.card-image-wrap {
+  position: relative;
+  width: 100%;
+  height: 220px;
+  overflow: hidden;
+}
+
+.card-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.card:hover .card-image {
+  transform: scale(1.04);
+}
+
+.card-grams {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(253, 250, 244, 0.92);
+  backdrop-filter: blur(6px);
+  border-radius: 20px;
+  padding: 4px 10px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--bark-soft);
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  padding: 20px 20px 0;
+}
+
+.card-subtitle {
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--honey-dark);
+}
+
+.card-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--bark);
+  line-height: 1.2;
+}
+
+.card-scent {
+  font-size: 12px;
+  color: var(--sage);
+}
+
+.card-desc {
+  font-size: 13px;
+  color: var(--bark-soft);
+  line-height: 1.55;
+  margin-top: 2px;
+}
+
+.card-tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.card-tag {
+  background: var(--honey-light);
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-size: 11px;
+  color: var(--honey-dark);
+  text-transform: capitalize;
+  font-weight: 500;
+}
+
+.card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px 20px;
+  margin-top: 12px;
+  border-top: 1px solid rgba(44,31,14,0.06);
+}
+
+.card-price {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--bark);
+}
+
+.add-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 18px;
+  border-radius: 8px;
+  border: none;
+  background: var(--bark);
+  color: var(--cream);
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.18s, transform 0.12s;
+}
+
+.add-btn:hover {
+  background: var(--honey-dark);
+  transform: scale(1.02);
+}
+
+.add-btn--added {
+  background: var(--sage);
+}
+
+.add-btn--added:hover {
+  background: var(--sage);
+}
