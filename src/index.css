@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&family=Cormorant+Garamond:wght@400;600;700&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --honey: #D4A017;
+  --honey-light: #F5E6C0;
+  --honey-dark: #A07810;
+  --cream: #FDFAF4;
+  --bark: #2C1F0E;
+  --bark-soft: #4A3520;
+  --sage: #7A8C6E;
+  --white: #FFFFFF;
+  --shadow: 0 4px 24px rgba(44,31,14,0.10);
+  --shadow-lg: 0 8px 40px rgba(44,31,14,0.18);
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--bark);
+}
+
+body { min-height: 100vh; background: var(--cream); }
+
+h1,h2,h3,h4 { font-family: 'Playfair Display', serif; }
+
+button { cursor: pointer; font-family: 'DM Sans', sans-serif;
+  font-size: 17px;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--cream); }
+::-webkit-scrollbar-thumb { background: var(--honey-light); border-radius: 3px; }
